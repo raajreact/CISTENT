@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "60905189543",
+    "project_id": "cistent-demo",
+    "storage_bucket": "cistent-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60905189543:android:513fb672d49c7ba8692b82",
+        "android_client_info": {
+          "package_name": "com.example.cistent"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "60905189543-pd3l8nmlpckb9kefqq54tjncvpe96p4l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cistent",
+            "certificate_hash": "23f0abf5a1b5ff79560f48aa89ae97f1a8a869ae"
+          }
+        },
+        {
+          "client_id": "60905189543-tddrvnvcrahb03e5v77ra3s62ki82tjf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cistent",
+            "certificate_hash": "a5824363fd4593c397d82519ccc70eefc7941a94"
+          }
+        },
+        {
+          "client_id": "60905189543-op9qgrph4ji93ki28sd51f32c9roachf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8M1zmVqDoDS_coavRRebakooTmGXDXJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "60905189543-op9qgrph4ji93ki28sd51f32c9roachf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

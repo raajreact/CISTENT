@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <color name="cistent_primary">#FF7043F4</color>
+    <color name="cistent_onPrimary">#FFFFFFFF</color>
+
+    <color name="cistent_background">#FF131313</color>
+
+    <color name="cistent_surface">#FF202020</color>
+    <color name="cistent_onSurface">#FFEEEEEE</color> <color name="cistent_secondary">#FF00BFA5</color>
+
+</resources>

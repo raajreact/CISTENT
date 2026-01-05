@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.CISTENT" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/cistent_primary</item>
+        <item name="colorOnPrimary">@color/cistent_onPrimary</item>
+
+        <item name="android:colorBackground">@color/cistent_background</item>
+
+        <item name="colorSurface">@color/cistent_surface</item>
+        <item name="colorOnSurface">@color/cistent_onSurface</item>
+
+        <item name="android:textColor">@color/cistent_onSurface</item>
+
+        <item name="materialCardViewStyle">@style/Widget.Material3.CardView.Elevated</item>
+        <item name="cardCornerRadius">16dp</item>
+
+    </style>
+
+    <style name="Theme.CISTENT" parent="Base.Theme.CISTENT" />
+</resources>
